@@ -53,6 +53,45 @@ header, nav, main, footer {
   max-width: 800px;
   margin: auto;
 }
+/* ===== Commit 2 ===== */
+
+/* NAV: remove bullets + flex row + centered */
+nav {
+  background-color: var(--c-background-highlights);
+  width: 100%;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 12px 10px;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+}
+
+nav li {
+  text-align: center;
+}
+
+/* NAV links: readable + hover orange */
+nav a {
+  color: var(--base-font-color);
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--c-orange);
+}
+
+/* ARTICLE links: magenta + hover orange */
+article a {
+  color: var(--c-magenta);
+}
+
+article a:hover {
+  color: var(--c-orange);
+}
     </style>
 
   </head>
@@ -87,7 +126,10 @@ header, nav, main, footer {
       <article>
         <h2>Article heading</h2>
 
-        <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Donec a diam lectus. Set sit amet ipsum mauris. Maecenas congue ligula as quam viverra nec consectetur ant hendrerit. Donec et mollis dolor. Praesent et diam eget libero egestas mattis sit amet vitae augue. Nam tincidunt congue enim, ut porta lorem lacinia consectetur.</p>
+        <p> Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+          <a href="https://example.com">Example link</a>
+          Donec a diam lectus.
+        </p>
 
         <h3>Subsection</h3>
 
